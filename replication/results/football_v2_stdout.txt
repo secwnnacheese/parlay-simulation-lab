@@ -1,0 +1,60 @@
+=== FOOTBALL V2 (raw stdout) ===
+files=25 rows_total=8908 eval_start=2022-07-01 n_eval=7082 blocks=42 (2022-08..2026-05)
+--- metrics on eval subset ---
+elo_only_ll        = 0.991984  (muse 0.99001, diff +0.001974)
+full_features_ll   = 0.985504  (muse 0.99136, diff -0.005856)
+closing_power_ll   = 0.966095  (muse 0.96599, diff +0.000105)
+blend_ll           = 0.966886  (muse 0.96638, diff +0.000506)
+n_eval_ours=7082 muse_n=6908 diff=+174
+--- blend weight (market weight w; blend = w*market + (1-w)*model_full) ---
+first block w fallback: fallback market-only (no prior block preds)
+2022-08 n= 202 w=1.00 ll_market=0.963459 ll_model=1.015414 ll_elo=0.987786 ll_blend=0.963459
+2022-09 n= 141 w=1.00 ll_market=1.002582 ll_model=1.004685 ll_elo=1.000410 ll_blend=1.002582
+2022-10 n= 261 w=0.55 ll_market=0.941247 ll_model=0.951060 ll_elo=0.968175 ll_blend=0.942062
+2022-11 n= 117 w=0.85 ll_market=0.909861 ll_model=0.924384 ll_elo=0.956347 ll_blend=0.910399
+2022-12 n=  38 w=1.00 ll_market=0.906299 ll_model=0.942368 ll_elo=0.901593 ll_blend=0.906299
+2023-01 n= 190 w=1.00 ll_market=1.033738 ll_model=1.047466 ll_elo=1.022209 ll_blend=1.033738
+2023-02 n= 208 w=0.90 ll_market=0.973077 ll_model=0.983023 ll_elo=0.988154 ll_blend=0.972701
+2023-03 n= 151 w=0.80 ll_market=0.985303 ll_model=1.006626 ll_elo=1.028983 ll_blend=0.987542
+2023-04 n= 260 w=1.00 ll_market=0.990095 ll_model=1.006405 ll_elo=1.008982 ll_blend=0.990095
+2023-05 n= 228 w=0.95 ll_market=0.968330 ll_model=0.984963 ll_elo=1.010323 ll_blend=0.968098
+2023-06 n=  30 w=0.85 ll_market=1.085047 ll_model=1.097739 ll_elo=1.100809 ll_blend=1.081806
+2023-08 n= 124 w=0.65 ll_market=0.954460 ll_model=0.980352 ll_elo=0.987393 ll_blend=0.958185
+2023-09 n= 189 w=1.00 ll_market=0.947627 ll_model=0.970088 ll_elo=0.974915 ll_blend=0.947627
+2023-10 n= 165 w=1.00 ll_market=0.896729 ll_model=0.931161 ll_elo=0.928110 ll_blend=0.896729
+2023-11 n= 144 w=1.00 ll_market=0.990627 ll_model=0.998479 ll_elo=1.018527 ll_blend=0.990627
+2023-12 n= 230 w=0.65 ll_market=0.941515 ll_model=0.959815 ll_elo=0.968947 ll_blend=0.944959
+2024-01 n= 140 w=1.00 ll_market=0.951904 ll_model=0.968032 ll_elo=0.963950 ll_blend=0.951904
+2024-02 n= 199 w=1.00 ll_market=0.983302 ll_model=0.997627 ll_elo=1.009854 ll_blend=0.983302
+2024-03 n= 180 w=1.00 ll_market=0.956328 ll_model=0.971756 ll_elo=0.980454 ll_blend=0.956328
+2024-04 n= 202 w=0.95 ll_market=0.975668 ll_model=0.998191 ll_elo=1.008317 ll_blend=0.976002
+2024-05 n= 178 w=1.00 ll_market=0.919260 ll_model=0.965209 ll_elo=0.981899 ll_blend=0.919260
+2024-06 n=   1 w=1.00 ll_market=1.735382 ll_model=1.273629 ll_elo=1.631037 ll_blend=1.735382
+2024-08 n= 125 w=0.00 ll_market=0.962497 ll_model=0.963848 ll_elo=0.970983 ll_blend=0.963848
+2024-09 n= 174 w=0.50 ll_market=0.931417 ll_model=0.953042 ll_elo=0.946753 ll_blend=0.938045
+2024-10 n= 153 w=1.00 ll_market=0.953573 ll_model=0.953644 ll_elo=0.970516 ll_blend=0.953573
+2024-11 n= 167 w=0.50 ll_market=0.968239 ll_model=1.011812 ll_elo=1.008304 ll_blend=0.984986
+2024-12 n= 199 w=1.00 ll_market=0.978224 ll_model=1.007613 ll_elo=1.007086 ll_blend=0.978224
+2025-01 n= 185 w=1.00 ll_market=0.985031 ll_model=1.007530 ll_elo=1.011287 ll_blend=0.985031
+2025-02 n= 196 w=1.00 ll_market=0.933632 ll_model=0.974703 ll_elo=0.974019 ll_blend=0.933632
+2025-03 n= 165 w=1.00 ll_market=0.978609 ll_model=0.998460 ll_elo=0.999106 ll_blend=0.978609
+2025-04 n= 203 w=1.00 ll_market=0.966623 ll_model=0.982697 ll_elo=0.988106 ll_blend=0.966623
+2025-05 n= 185 w=1.00 ll_market=0.942583 ll_model=0.983028 ll_elo=0.997906 ll_blend=0.942583
+2025-08 n= 126 w=1.00 ll_market=0.949039 ll_model=0.990033 ll_elo=0.982643 ll_blend=0.949039
+2025-09 n= 153 w=1.00 ll_market=0.951812 ll_model=0.956496 ll_elo=0.983450 ll_blend=0.951812
+2025-10 n= 165 w=0.65 ll_market=0.984741 ll_model=0.986584 ll_elo=0.983078 ll_blend=0.982138
+2025-11 n= 188 w=0.55 ll_market=0.932703 ll_model=0.938786 ll_elo=0.946776 ll_blend=0.933119
+2025-12 n= 170 w=0.85 ll_market=0.971472 ll_model=0.983162 ll_elo=0.989811 ll_blend=0.971515
+2026-01 n= 223 w=0.95 ll_market=0.990861 ll_model=1.014479 ll_elo=1.033922 ll_blend=0.991511
+2026-02 n= 193 w=1.00 ll_market=0.964686 ll_model=0.968696 ll_elo=0.978319 ll_blend=0.964686
+2026-03 n= 166 w=0.65 ll_market=0.985423 ll_model=1.004413 ll_elo=0.997206 ll_blend=0.988356
+2026-04 n= 181 w=1.00 ll_market=0.981669 ll_model=0.988932 ll_elo=1.009534 ll_blend=0.981669
+2026-05 n= 187 w=0.70 ll_market=1.039171 ll_model=1.055038 ll_elo=1.076325 ll_blend=1.036409
+--- last 5 blocks ---
+2026-01 n= 223 w_market=0.95 ll_blend=0.991511
+2026-02 n= 193 w_market=1.00 ll_blend=0.964686
+2026-03 n= 166 w_market=0.65 ll_blend=0.988356
+2026-04 n= 181 w_market=1.00 ll_blend=0.981669
+2026-05 n= 187 w_market=0.70 ll_blend=1.036409
+blocks with w_market==0.0: 1 / 42
+mean_w_last_5=0.860

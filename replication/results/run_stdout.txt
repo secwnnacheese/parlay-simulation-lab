@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "seed": 20261216,
+    "n_runs": 100000,
+    "bankroll0": 80000.0,
+    "stake": 8000.0,
+    "odds_per_leg": 1.9,
+    "true_leg_prob": 0.5,
+    "tickets": 300,
+    "margin": 0.05,
+    "target_profit": 50000.0,
+    "target_tickets": 10
+  },
+  "claim_a_expected_return": [
+    {
+      "legs": 1,
+      "(1-m)^N": 0.95,
+      "pct": 95.0,
+      "muse_pct": 95.0,
+      "abs_diff_pp": 0.0,
+      "match": true
+    },
+    {
+      "legs": 2,
+      "(1-m)^N": 0.9025,
+      "pct": 90.25,
+      "muse_pct": 90.3,
+      "abs_diff_pp": 0.05,
+      "match": true
+    },
+    {
+      "legs": 3,
+      "(1-m)^N": 0.857375,
+      "pct": 85.7375,
+      "muse_pct": 85.7,
+      "abs_diff_pp": 0.0375,
+      "match": true
+    },
+    {
+      "legs": 5,
+      "(1-m)^N": 0.773781,
+      "pct": 77.3781,
+      "muse_pct": 77.4,
+      "abs_diff_pp": 0.0219,
+      "match": true
+    },
+    {
+      "legs": 10,
+      "(1-m)^N": 0.598737,
+      "pct": 59.8737,
+      "muse_pct": 59.9,
+      "abs_diff_pp": 0.0263,
+      "match": true
+    }
+  ],
+  "claim_b_ruin": {
+    "params": {
+      "n_runs": 100000,
+      "tickets": 300,
+      "bankroll0": 80000.0,
+      "stake": 8000.0,
+      "odds_per_leg": 1.9,
+      "p_leg": 0.5,
+      "seed_rule": "default_rng(20261216 + legs); all-in +1000"
+    },
+    "muse_pct": {
+      "1": 82.5,
+      "2": 93.3,
+      "3": 95.8,
+      "5": 97.2,
+      "10": 99.0
+    },
+    "per_legs_raw": {
+      "1": {
+        "D1_bankroll_lt_stake": 82.544,
+        "D2_bankroll_le_zero": 6.578,
+        "D3_stop_when_cannot_stake": 82.544,
+        "D4_all_in_partial_ruin_le_zero": 81.593
+      },
+      "2": {
+        "D1_bankroll_lt_stake": 93.157,
+        "D2_bankroll_le_zero": 5.621,
+        "D3_stop_when_cannot_stake": 93.157,
+        "D4_all_in_partial_ruin_le_zero": 92.642
+      },
+      "3": {
+        "D1_bankroll_lt_stake": 95.785,
+        "D2_bankroll_le_zero": 26.473,
+        "D3_stop_when_cannot_stake": 95.785,
+        "D4_all_in_partial_ruin_le_zero": 95.552
+      },
+      "5": {
+        "D1_bankroll_lt_stake": 97.252,
+        "D2_bankroll_le_zero": 72.71,
+        "D3_stop_when_cannot_stake": 97.252,
+        "D4_all_in_partial_ruin_le_zero": 97.13
+      },
+      "10": {
+        "D1_bankroll_lt_stake": 99.036,
+        "D2_bankroll_le_zero": 99.036,
+        "D3_stop_when_cannot_stake": 99.036,
+        "D4_all_in_partial_ruin_le_zero": 99.013
+      }
+    },
+    "by_definition": [
+      {
+        "definition": "D1_bankroll_lt_stake",
+        "ruin_pct": {
+          "1": 82.544,
+          "2": 93.157,
+          "3": 95.785,
+          "5": 97.252,
+          "10": 99.036
+        },
+        "abs_diff_pp_vs_muse": {
+          "1": 0.044,
+          "2": 0.143,
+          "3": 0.015,
+          "5": 0.052,
+          "10": 0.036
+        },
+        "max_abs_diff_pp": 0.143
+      },
+      {
+        "definition": "D2_bankroll_le_zero",
+        "ruin_pct": {
+          "1": 6.578,
+          "2": 5.621,
+          "3": 26.473,
+          "5": 72.71,
+          "10": 99.036
+        },
+        "abs_diff_pp_vs_muse": {
+          "1": 75.922,
+          "2": 87.679,
+          "3": 69.327,
+          "5": 24.49,
+          "10": 0.036
+        },
+        "max_abs_diff_pp": 87.679
+      },
+      {
+        "definition": "D3_stop_when_cannot_stake",
+        "ruin_pct": {
+          "1": 82.544,
+          "2": 93.157,
+          "3": 95.785,
+          "5": 97.252,
+          "10": 99.036
+        },
+        "abs_diff_pp_vs_muse": {
+          "1": 0.044,
+          "2": 0.143,
+          "3": 0.015,
+          "5": 0.052,
+          "10": 0.036
+        },
+        "max_abs_diff_pp": 0.143
+      },
+      {
+        "definition": "D4_all_in_partial_ruin_le_zero",
+        "ruin_pct": {
+          "1": 81.593,
+          "2": 92.642,
+          "3": 95.552,
+          "5": 97.13,
+          "10": 99.013
+        },
+        "abs_diff_pp_vs_muse": {
+          "1": 0.907,
+          "2": 0.658,
+          "3": 0.248,
+          "5": 0.07,
+          "10": 0.013
+        },
+        "max_abs_diff_pp": 0.907
+      }
+    ]
+  },
+  "claim_c_target_profit": {
+    "rule": "final bankroll >= 130,000 after 10 tickets (10 * stake 8,000)",
+    "exact_binomial": [
+      {
+        "legs": 1,
+        "win_prob_per_ticket": 0.5,
+        "odds_product": 1.9,
+        "net_profit_per_win_gt_target": null,
+        "wins_needed_out_of_10": 9,
+        "P_profit_ge_50000_pct": 1.0742,
+        "EV_per_ticket": -400.0,
+        "EV_per_10_tickets": -4000.0,
+        "EV_per_10_tickets_int": -4000
+      },
+      {
+        "legs": 2,
+        "win_prob_per_ticket": 0.25,
+        "odds_product": 3.61,
+        "net_profit_per_win_gt_target": null,
+        "wins_needed_out_of_10": 5,
+        "P_profit_ge_50000_pct": 7.8127,
+        "EV_per_ticket": -780.0,
+        "EV_per_10_tickets": -7800.0,
+        "EV_per_10_tickets_int": -7800
+      },
+      {
+        "legs": 3,
+        "win_prob_per_ticket": 0.125,
+        "odds_product": 6.859,
+        "net_profit_per_win_gt_target": null,
+        "wins_needed_out_of_10": 3,
+        "P_profit_ge_50000_pct": 11.9502,
+        "EV_per_ticket": -1141.0,
+        "EV_per_10_tickets": -11410.0,
+        "EV_per_10_tickets_int": -11410
+      },
+      {
+        "legs": 5,
+        "win_prob_per_ticket": 0.03125,
+        "odds_product": 24.761,
+        "net_profit_per_win_gt_target": null,
+        "wins_needed_out_of_10": 1,
+        "P_profit_ge_50000_pct": 27.2024,
+        "EV_per_ticket": -1809.7525,
+        "EV_per_10_tickets": -18097.525,
+        "EV_per_10_tickets_int": -18098
+      },
+      {
+        "legs": 10,
+        "win_prob_per_ticket": 0.00097656,
+        "odds_product": 613.1066,
+        "net_profit_per_win_gt_target": null,
+        "wins_needed_out_of_10": 1,
+        "P_profit_ge_50000_pct": 0.9723,
+        "EV_per_ticket": -3210.1045,
+        "EV_per_10_tickets": -32101.0449,
+        "EV_per_10_tickets_int": -32101
+      }
+    ],
+    "most_likely_legs": 5,
+    "muse_claim": {
+      "legs": 5,
+      "prob_pct": 27.2,
+      "ev_per_10": -18098
+    },
+    "muse_prob_matches_leg5": true,
+    "muse_ev_leg5_matches": true,
+    "mc_prob_pct": {
+      "1": 1.069,
+      "2": 7.872,
+      "3": 11.912,
+      "5": 27.353,
+      "10": 1.001
+    }
+  },
+  "claim_d_stake_fraction": {
+    "stake_over_bankroll": 0.1,
+    "pct": 10.0,
+    "muse_pct": 10.0,
+    "match": true
+  },
+  "verdict": {
+    "a_all_match": true,
+    "b_best_definition": "D1_bankroll_lt_stake",
+    "b_max_abs_diff_pp_D1": 0.143,
+    "b_match_within_0.5pp": true,
+    "c_most_likely_leg5": true,
+    "c_prob_27.2_exact": true,
+    "c_ev_-18098": true,
+    "d_10pct": true
+  }
+}

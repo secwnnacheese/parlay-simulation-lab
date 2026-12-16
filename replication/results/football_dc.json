@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "source": "football-data.co.uk 25 CSV",
+    "files": 25,
+    "rows_total": 8908,
+    "leagues": [
+      "D1",
+      "E0",
+      "F1",
+      "I1",
+      "SP1"
+    ],
+    "setup": {
+      "refit_days": 30,
+      "window_days": 1095,
+      "xi": 0.0018,
+      "eval_start": "2022-07-01",
+      "penaltyblog": "1.13.2",
+      "max_goals": 10,
+      "blend_primary": "0.75*closing_power + 0.25*DC"
+    },
+    "muse_claims": {
+      "n_eval": 6967,
+      "poisson_ll": 0.99492,
+      "dc_ll": 0.99476,
+      "closing_power_ll": 0.96521,
+      "blend_ll": 0.96885,
+      "base_rate_preds": 131
+    }
+  },
+  "per_league": {
+    "D1": {
+      "n_eval": 1224,
+      "n_fits": 35,
+      "base_rate_preds": 27,
+      "poisson_ll": 1.003196,
+      "dc_ll": 1.00049,
+      "closing_power_ll": 0.969635,
+      "blend_75market_25dc_ll": 0.973083,
+      "blend_25market_75dc_ll": 0.988111
+    },
+    "E0": {
+      "n_eval": 1520,
+      "n_fits": 36,
+      "base_rate_preds": 32,
+      "poisson_ll": 0.990117,
+      "dc_ll": 0.989899,
+      "closing_power_ll": 0.960057,
+      "blend_75market_25dc_ll": 0.963049,
+      "blend_25market_75dc_ll": 0.977719
+    },
+    "F1": {
+      "n_eval": 1298,
+      "n_fits": 37,
+      "base_rate_preds": 23,
+      "poisson_ll": 1.004219,
+      "dc_ll": 1.005851,
+      "closing_power_ll": 0.977751,
+      "blend_75market_25dc_ll": 0.980875,
+      "blend_25market_75dc_ll": 0.994735
+    },
+    "I1": {
+      "n_eval": 1520,
+      "n_fits": 36,
+      "base_rate_preds": 31,
+      "poisson_ll": 0.996076,
+      "dc_ll": 0.995543,
+      "closing_power_ll": 0.967655,
+      "blend_75market_25dc_ll": 0.971031,
+      "blend_25market_75dc_ll": 0.984694
+    },
+    "SP1": {
+      "n_eval": 1520,
+      "n_fits": 36,
+      "base_rate_preds": 28,
+      "poisson_ll": 0.985393,
+      "dc_ll": 0.986122,
+      "closing_power_ll": 0.95777,
+      "blend_75market_25dc_ll": 0.961453,
+      "blend_25market_75dc_ll": 0.975417
+    }
+  },
+  "summary": {
+    "n_eval": 7082,
+    "base_rate_preds": 141,
+    "base_rate_preds_by_league": {
+      "D1": 27,
+      "E0": 32,
+      "F1": 23,
+      "I1": 31,
+      "SP1": 28
+    },
+    "poisson_ll": 0.995227,
+    "dc_ll": 0.995054,
+    "closing_power_ll": 0.966095,
+    "blend_75market_25dc_ll": 0.969421,
+    "blend_25market_75dc_ll": 0.983637,
+    "vs_muse": {
+      "n_eval": [
+        7082,
+        6967,
+        115
+      ],
+      "poisson_ll": [
+        0.995227,
+        0.99492,
+        0.000307
+      ],
+      "dc_ll": [
+        0.995054,
+        0.99476,
+        0.000294
+      ],
+      "closing_power_ll": [
+        0.966095,
+        0.96521,
+        0.000885
+      ],
+      "blend_ll": [
+        0.969421,
+        0.96885,
+        0.000571
+      ],
+      "base_rate_preds": [
+        141,
+        131,
+        10
+      ]
+    },
+    "diagnostic_eval_matches_by_min_prior_apps": {
+      "0": 32,
+      "1": 64,
+      "2": 96,
+      "3": 127,
+      "4": 158,
+      "5": 188,
+      "6": 219,
+      "7": 249,
+      "8": 281,
+      "9": 311,
+      "10": 343
+    }
+  }
+}

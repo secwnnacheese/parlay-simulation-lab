@@ -1,0 +1,278 @@
+{
+  "generated_utc": "2026-12-16T10:24:41Z",
+  "source": {
+    "name": "Valuebetennis — Tennis results and odds since 2021",
+    "license": "CC BY 4.0",
+    "files": [
+      {
+        "file": "valuebetennis-matchs-2021.csv",
+        "bytes": 9473096,
+        "sha256": "ea30ae06fab7734ada518b974aacf55bea3cde41ff569f1135c9d05f79cc9aee"
+      },
+      {
+        "file": "valuebetennis-matchs-2022.csv",
+        "bytes": 12700799,
+        "sha256": "e4bab3987820ecdded8895648ac7bcbdac2539410fc5d4a9901febb6f95b114c"
+      },
+      {
+        "file": "valuebetennis-matchs-2023.csv",
+        "bytes": 13735679,
+        "sha256": "fa45622d678b17176c8b950d09872538dd765a684b16e1910a3ede4e75664bfb"
+      },
+      {
+        "file": "valuebetennis-matchs-2024.csv",
+        "bytes": 12037856,
+        "sha256": "09437d8208c937d9efb82af232edf6c6f8520be7ec2d6773dde71886b79c68ef"
+      },
+      {
+        "file": "valuebetennis-matchs-2025.csv",
+        "bytes": 12544664,
+        "sha256": "46bd9c25673228aeb279f653b508a6e1c8f0b5291645614de6912a581f217d21"
+      },
+      {
+        "file": "valuebetennis-matchs-2026.csv",
+        "bytes": 13863453,
+        "sha256": "c6cf45a3194b55ab403d5276e9e5eaa905f27db024ffe83ddf82a6471b55616a"
+      }
+    ]
+  },
+  "columns_present": [
+    "match_id",
+    "date",
+    "tournoi",
+    "tournoi_id",
+    "categorie",
+    "genre",
+    "surface",
+    "tour",
+    "joueur1",
+    "joueur1_id",
+    "joueur2",
+    "joueur2_id",
+    "cote1_ouverture",
+    "cote2_ouverture",
+    "cote1_cloture",
+    "cote2_cloture",
+    "vainqueur_id",
+    "score",
+    "duree_min"
+  ],
+  "serve_stat_columns_present": [],
+  "definitions": {
+    "subset_eval": "date>=2023-01-01, cote1_cloture & cote2_cloture valid, winner in {p1,p2}, score parseable",
+    "score_orientation": "score written from joueur1 perspective",
+    "serve_return_model": "p_hold(A serves vs B)=sigmoid(mu+serve_A-return_B); mu=logit(0.80)",
+    "rating_update": "online gradient on game share g1/(g1+g2) from score, TB 7-6 counted 6-6; shrinkage toward 0 per match",
+    "match_model": "game->set DP with alternating server and tiebreak DP; match=best-of-3 (best-of-5 ATP Grand Chelem)",
+    "market_prob": "proportional vig removal: (1/o1)/((1/o1)+(1/o2))",
+    "blend": "w*market + (1-w)*model; primary inherited weight market_w=0.75",
+    "rps": "binary RPS == Brier score"
+  },
+  "counts": {
+    "rows_valid_result": 484285,
+    "eval_subset_with_score": 151882,
+    "fit_rows_used_all_dates_for_warmup": 484285
+  },
+  "hyperparam_grid_2023": [
+    {
+      "lr": 0.5,
+      "shrink": 0.0,
+      "logloss_2023": 0.67268,
+      "brier_2023": 0.23993,
+      "n": 39003
+    },
+    {
+      "lr": 0.5,
+      "shrink": 0.002,
+      "logloss_2023": 0.67191,
+      "brier_2023": 0.2396,
+      "n": 39003
+    },
+    {
+      "lr": 1.0,
+      "shrink": 0.0,
+      "logloss_2023": 0.671,
+      "brier_2023": 0.23857,
+      "n": 39003
+    },
+    {
+      "lr": 1.0,
+      "shrink": 0.002,
+      "logloss_2023": 0.66873,
+      "brier_2023": 0.2378,
+      "n": 39003
+    },
+    {
+      "lr": 2.0,
+      "shrink": 0.0,
+      "logloss_2023": 0.67135,
+      "brier_2023": 0.23679,
+      "n": 39003
+    },
+    {
+      "lr": 2.0,
+      "shrink": 0.002,
+      "logloss_2023": 0.66915,
+      "brier_2023": 0.23648,
+      "n": 39003
+    },
+    {
+      "lr": 4.0,
+      "shrink": 0.0,
+      "logloss_2023": 0.68292,
+      "brier_2023": 0.23694,
+      "n": 39003
+    },
+    {
+      "lr": 4.0,
+      "shrink": 0.002,
+      "logloss_2023": 0.68085,
+      "brier_2023": 0.23727,
+      "n": 39003
+    }
+  ],
+  "selected": {
+    "lr": 1.0,
+    "shrink": 0.002
+  },
+  "metrics": {
+    "model": {
+      "logloss": 0.65562,
+      "brier_rps": 0.23184,
+      "n": 151882
+    },
+    "market_closing_proportional_same_rows": {
+      "logloss": 0.58372,
+      "brier_rps": 0.20031,
+      "n": 151882
+    },
+    "market_closing_proportional_full_subset_prior": {
+      "logloss": 0.58673,
+      "n": 156378
+    },
+    "model_per_year": {
+      "2023": {
+        "logloss": 0.66873,
+        "brier_rps": 0.2378,
+        "n": 39003
+      },
+      "2024": {
+        "logloss": 0.66573,
+        "brier_rps": 0.23663,
+        "n": 25411
+      },
+      "2025": {
+        "logloss": 0.65071,
+        "brier_rps": 0.2293,
+        "n": 41376
+      },
+      "2026": {
+        "logloss": 0.64337,
+        "brier_rps": 0.22643,
+        "n": 46092
+      }
+    }
+  },
+  "blend_grid": {
+    "0.25": {
+      "logloss": 0.62638,
+      "brier": 0.21862,
+      "n": 151882
+    },
+    "0.5": {
+      "logloss": 0.60515,
+      "brier": 0.20895,
+      "n": 151882
+    },
+    "0.6": {
+      "logloss": 0.59861,
+      "brier": 0.20609,
+      "n": 151882
+    },
+    "0.7": {
+      "logloss": 0.59316,
+      "brier": 0.20379,
+      "n": 151882
+    },
+    "0.75": {
+      "logloss": 0.59085,
+      "brier": 0.20285,
+      "n": 151882
+    },
+    "0.8": {
+      "logloss": 0.58882,
+      "brier": 0.20206,
+      "n": 151882
+    },
+    "0.9": {
+      "logloss": 0.58563,
+      "brier": 0.2009,
+      "n": 151882
+    }
+  },
+  "calibration_model": {
+    "bins": [
+      {
+        "bin": "0.0-0.1",
+        "n": 506,
+        "pred_mean": 0.07198,
+        "obs_rate": 0.11858
+      },
+      {
+        "bin": "0.1-0.2",
+        "n": 4029,
+        "pred_mean": 0.1621,
+        "obs_rate": 0.21072
+      },
+      {
+        "bin": "0.2-0.3",
+        "n": 12124,
+        "pred_mean": 0.25731,
+        "obs_rate": 0.29652
+      },
+      {
+        "bin": "0.3-0.4",
+        "n": 23680,
+        "pred_mean": 0.35455,
+        "obs_rate": 0.38758
+      },
+      {
+        "bin": "0.4-0.5",
+        "n": 33536,
+        "pred_mean": 0.45134,
+        "obs_rate": 0.46395
+      },
+      {
+        "bin": "0.5-0.6",
+        "n": 33964,
+        "pred_mean": 0.54837,
+        "obs_rate": 0.54143
+      },
+      {
+        "bin": "0.6-0.7",
+        "n": 24870,
+        "pred_mean": 0.64612,
+        "obs_rate": 0.62288
+      },
+      {
+        "bin": "0.7-0.8",
+        "n": 13489,
+        "pred_mean": 0.7434,
+        "obs_rate": 0.70161
+      },
+      {
+        "bin": "0.8-0.9",
+        "n": 4919,
+        "pred_mean": 0.83858,
+        "obs_rate": 0.79386
+      },
+      {
+        "bin": "0.9-1.0",
+        "n": 765,
+        "pred_mean": 0.93121,
+        "obs_rate": 0.89935
+      }
+    ],
+    "ece": 0.02319
+  }
+}

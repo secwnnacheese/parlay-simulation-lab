@@ -1,0 +1,268 @@
+{
+  "source": "Valuebetennis CC BY 4.0 https://www.valuebetennis.com/en/donnees.htm",
+  "n_total": 484292,
+  "date_min": "2021-01-01 12:00:00+00:00",
+  "date_max": "2026-12-16 11:00:00+00:00",
+  "overall": {
+    "n": 190580,
+    "favourite_win_rate": 0.6887343897575822,
+    "mean_overround_close_pct": 5.258065191644472,
+    "mean_overround_open_pct": 6.050892962721961,
+    "flat_roi_favourite_close": -0.03621482841851191,
+    "flat_roi_underdog_close": -0.10399263301500683,
+    "market_close": {
+      "n": 190580,
+      "log_loss": 0.5815843448330811,
+      "brier": 0.19948906677836464,
+      "accuracy_argmax": 0.6887343897575822
+    }
+  },
+  "by_category": {
+    "Challenger": {
+      "n": 82925,
+      "favourite_win_rate": 0.6757913777509797,
+      "mean_overround_close_pct": 5.331580358796798,
+      "mean_overround_open_pct": 6.0397186987751015,
+      "flat_roi_favourite_close": -0.03723166716912873,
+      "flat_roi_underdog_close": -0.09806728971962617,
+      "market_close": {
+        "n": 82925,
+        "log_loss": 0.5960783227950193,
+        "brier": 0.20569920402603162,
+        "accuracy_argmax": 0.6757913777509797
+      }
+    },
+    "Coupe Davis / BJK Cup": {
+      "n": 475,
+      "favourite_win_rate": 0.6926315789473684,
+      "mean_overround_close_pct": 3.8601564873875547,
+      "mean_overround_open_pct": 4.038009759847138,
+      "flat_roi_favourite_close": -0.07030526315789473,
+      "flat_roi_underdog_close": -0.10593052631578946,
+      "market_close": {
+        "n": 475,
+        "log_loss": 0.5432969827577733,
+        "brier": 0.18798891244303964,
+        "accuracy_argmax": 0.6926315789473684
+      }
+    },
+    "Grand Chelem": {
+      "n": 8597,
+      "favourite_win_rate": 0.7026869838315691,
+      "mean_overround_close_pct": 3.3522802647200853,
+      "mean_overround_open_pct": 3.824314118241376,
+      "flat_roi_favourite_close": -0.02227393276724439,
+      "flat_roi_underdog_close": -0.08892916133534955,
+      "market_close": {
+        "n": 8597,
+        "log_loss": 0.5634493262653433,
+        "brier": 0.19195946706268754,
+        "accuracy_argmax": 0.7026869838315691
+      }
+    },
+    "ITF": {
+      "n": 72664,
+      "favourite_win_rate": 0.7083562699548607,
+      "mean_overround_close_pct": 6.147554910475604,
+      "mean_overround_open_pct": 7.19952389601798,
+      "flat_roi_favourite_close": -0.03775685346251238,
+      "flat_roi_underdog_close": -0.1305260101288121,
+      "market_close": {
+        "n": 72664,
+        "log_loss": 0.5620994083755998,
+        "brier": 0.19093332581167702,
+        "accuracy_argmax": 0.7083562699548607
+      }
+    },
+    "Main tour": {
+      "n": 16774,
+      "favourite_win_rate": 0.6740193156074877,
+      "mean_overround_close_pct": 3.224267187898662,
+      "mean_overround_open_pct": 3.662894521254113,
+      "flat_roi_favourite_close": -0.02771312745916299,
+      "flat_roi_underdog_close": -0.06951770597353046,
+      "market_close": {
+        "n": 16774,
+        "log_loss": 0.593451074690671,
+        "brier": 0.20512076259033096,
+        "accuracy_argmax": 0.6740193156074877
+      }
+    },
+    "Masters": {
+      "n": 9120,
+      "favourite_win_rate": 0.6640350877192982,
+      "mean_overround_close_pct": 3.1148992751431206,
+      "mean_overround_open_pct": 3.599301912611589,
+      "flat_roi_favourite_close": -0.04148399122807018,
+      "flat_roi_underdog_close": -0.02396381578947368,
+      "market_close": {
+        "n": 9120,
+        "log_loss": 0.6022872006826998,
+        "brier": 0.20852092177281062,
+        "accuracy_argmax": 0.6640350877192982
+      }
+    }
+  },
+  "by_genre": {
+    "atp": {
+      "n": 110480,
+      "favourite_win_rate": 0.68651339608979,
+      "mean_overround_close_pct": 5.118137211035221,
+      "mean_overround_open_pct": 5.861743857599378,
+      "flat_roi_favourite_close": -0.03564189898624185,
+      "flat_roi_underdog_close": -0.10192858435916002,
+      "market_close": {
+        "n": 110480,
+        "log_loss": 0.5835221408638749,
+        "brier": 0.20027584607883944,
+        "accuracy_argmax": 0.68651339608979
+      }
+    },
+    "wta": {
+      "n": 80100,
+      "favourite_win_rate": 0.6917977528089888,
+      "mean_overround_close_pct": 5.451064483750713,
+      "mean_overround_open_pct": 6.311781765892284,
+      "flat_roi_favourite_close": -0.03700505617977528,
+      "flat_roi_underdog_close": -0.10683952559300873,
+      "market_close": {
+        "n": 80100,
+        "log_loss": 0.5789115894587726,
+        "brier": 0.19840388104657358,
+        "accuracy_argmax": 0.6917977528089888
+      }
+    }
+  },
+  "by_year": {
+    "2022": {
+      "n": 34202,
+      "favourite_win_rate": 0.705192678790714,
+      "mean_overround_close_pct": 5.8030499046733315,
+      "mean_overround_open_pct": 6.491925226024839,
+      "flat_roi_favourite_close": -0.03579147418279632,
+      "flat_roi_underdog_close": -0.1386860709900006,
+      "market_close": {
+        "n": 34202,
+        "log_loss": 0.5602685614631187,
+        "brier": 0.1907092788444385,
+        "accuracy_argmax": 0.705192678790714
+      }
+    },
+    "2023": {
+      "n": 39651,
+      "favourite_win_rate": 0.6702479130412852,
+      "mean_overround_close_pct": 5.657544923675644,
+      "mean_overround_open_pct": 6.336662536307747,
+      "flat_roi_favourite_close": -0.045106706009936694,
+      "flat_roi_underdog_close": -0.08891692517212682,
+      "market_close": {
+        "n": 39651,
+        "log_loss": 0.6033101044731283,
+        "brier": 0.20854450195874147,
+        "accuracy_argmax": 0.6702479130412852
+      }
+    },
+    "2024": {
+      "n": 26108,
+      "favourite_win_rate": 0.671365098820285,
+      "mean_overround_close_pct": 5.263115770374035,
+      "mean_overround_open_pct": 5.936793487520819,
+      "flat_roi_favourite_close": -0.0362860808947449,
+      "flat_roi_underdog_close": -0.09395070476482303,
+      "market_close": {
+        "n": 26108,
+        "log_loss": 0.6030640010471864,
+        "brier": 0.2085681113299256,
+        "accuracy_argmax": 0.671365098820285
+      }
+    },
+    "2025": {
+      "n": 42554,
+      "favourite_win_rate": 0.678385110682897,
+      "mean_overround_close_pct": 5.583602546273108,
+      "mean_overround_open_pct": 6.261012336107186,
+      "flat_roi_favourite_close": -0.03886196362269117,
+      "flat_roi_underdog_close": -0.09890322883865205,
+      "market_close": {
+        "n": 42554,
+        "log_loss": 0.5965312824963802,
+        "brier": 0.2053422677425073,
+        "accuracy_argmax": 0.678385110682897
+      }
+    },
+    "2026": {
+      "n": 48065,
+      "favourite_win_rate": 0.7108706959325913,
+      "mean_overround_close_pct": 4.249761538089506,
+      "mean_overround_open_pct": 5.3772687965258,
+      "flat_roi_favourite_close": -0.02679843961302403,
+      "flat_roi_underdog_close": -0.10170263185269948,
+      "market_close": {
+        "n": 48065,
+        "log_loss": 0.5539291170700527,
+        "brier": 0.18815267725581666,
+        "accuracy_argmax": 0.7108706959325913
+      }
+    }
+  },
+  "elo_walk_forward_2023plus_same_subset": {
+    "n": 151160,
+    "elo": {
+      "n": 151160,
+      "log_loss": 0.6353274623706029,
+      "brier": 0.22261707967000186,
+      "accuracy_argmax": 0.6358825086001588
+    },
+    "elo_surface_blend": {
+      "n": 151160,
+      "log_loss": 0.6398518177085993,
+      "brier": 0.22457930794552114,
+      "accuracy_argmax": 0.6326739878274675
+    },
+    "market_close_power": {
+      "n": 151160,
+      "log_loss": 0.589711522029978,
+      "brier": 0.20278170064079062,
+      "accuracy_argmax": 0.6824622916115375
+    },
+    "market_open_power": {
+      "n": 151160,
+      "log_loss": 0.5928222290690023,
+      "brier": 0.20405218010174878,
+      "accuracy_argmax": 0.679591161682985
+    },
+    "blend_75_market_25_elo_surface": {
+      "n": 151160,
+      "log_loss": 0.5929801351497008,
+      "brier": 0.2039222953320788,
+      "accuracy_argmax": 0.6811656522889653
+    }
+  },
+  "elo_by_category_2023plus": {
+    "Challenger": {
+      "n": 69436,
+      "elo_surface_log_loss": 0.6468333008214047,
+      "market_close_log_loss": 0.6000860380211677
+    },
+    "Grand Chelem": {
+      "n": 7176,
+      "elo_surface_log_loss": 0.6215082462370448,
+      "market_close_log_loss": 0.5616790705012173
+    },
+    "ITF": {
+      "n": 52847,
+      "elo_surface_log_loss": 0.631226497281744,
+      "market_close_log_loss": 0.5763439574202539
+    },
+    "Main tour": {
+      "n": 13643,
+      "elo_surface_log_loss": 0.6466117710028545,
+      "market_close_log_loss": 0.5955984962863665
+    },
+    "Masters": {
+      "n": 7703,
+      "elo_surface_log_loss": 0.6419347113970216,
+      "market_close_log_loss": 0.6053633990348395
+    }
+  }
+}

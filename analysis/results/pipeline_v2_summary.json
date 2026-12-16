@@ -1,0 +1,164 @@
+{
+  "n_total": 8908,
+  "n_evaluated_same_subset": 6908,
+  "date_min_evaluated": "2022-08-29",
+  "date_max_evaluated": "2026-05-24",
+  "features": [
+    "bias",
+    "elo_diff",
+    "abs_elo_diff",
+    "att_h",
+    "att_a",
+    "sot_h",
+    "sot_a",
+    "shots_h",
+    "shots_a",
+    "pts_diff",
+    "tempo",
+    "rest_diff",
+    "new_home",
+    "new_away"
+  ],
+  "models": {
+    "elo_only_logistic": {
+      "n": 6908,
+      "log_loss": 0.9900134711337575,
+      "brier": 0.5904177978784682,
+      "rps": 0.2015698134371222,
+      "accuracy_argmax": 0.524174869716271
+    },
+    "full_process_features": {
+      "n": 6908,
+      "log_loss": 0.9913626374772163,
+      "brier": 0.5912490999905717,
+      "rps": 0.20190848712734086,
+      "accuracy_argmax": 0.5257672264041691
+    },
+    "closing_market_power": {
+      "n": 6908,
+      "log_loss": 0.9659895374972255,
+      "brier": 0.5744512200018669,
+      "rps": 0.19435526186778862,
+      "accuracy_argmax": 0.5455993051534452
+    },
+    "blend_market_elo_past_weight": {
+      "n": 6908,
+      "log_loss": 0.9664011254314515,
+      "brier": 0.574719278568302,
+      "rps": 0.19446548077559878,
+      "accuracy_argmax": 0.545888824551245
+    },
+    "blend_market_full_past_weight": {
+      "n": 6908,
+      "log_loss": 0.9663819409580839,
+      "brier": 0.5747251942024467,
+      "rps": 0.19449091180335343,
+      "accuracy_argmax": 0.5464678633468443
+    }
+  },
+  "blend_weights_chosen_from_past": {
+    "elo": [
+      0.0,
+      0.35000000000000003,
+      0.0,
+      0.15000000000000002,
+      0.1,
+      0.05,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full": [
+      0.0,
+      0.4,
+      0.0,
+      0.15000000000000002,
+      0.1,
+      0.05,
+      0.05,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "over_under_2_5": [
+    {
+      "market": "Avg pre-closing",
+      "n": 8907,
+      "mean_overround_pct": 5.273810896719496,
+      "log_loss_binary": 0.6710558201700504,
+      "brier_binary": 0.23917839089476403,
+      "mean_p_over": 0.531098957536665,
+      "observed_over_rate": 0.531492084877063,
+      "flat_roi_over": -0.048149769843942966,
+      "flat_roi_under": -0.059898955877399795
+    },
+    {
+      "market": "Avg closing",
+      "n": 8908,
+      "mean_overround_pct": 5.149381704982048,
+      "log_loss_binary": 0.6683318269826785,
+      "brier_binary": 0.23786338914154484,
+      "mean_p_over": 0.528465538303583,
+      "observed_over_rate": 0.5315446789402783,
+      "flat_roi_over": -0.04258868432869331,
+      "flat_roi_under": -0.06428154467894029
+    }
+  ],
+  "asian_handicap": [
+    {
+      "market": "Avg pre-closing",
+      "n": 8902,
+      "mean_overround_pct": 4.326127275566677,
+      "flat_roi_home": -0.05403841833295889,
+      "flat_roi_away": -0.014016513143113914,
+      "push_rate": 0.06391822062457875
+    },
+    {
+      "market": "Avg closing",
+      "n": 8908,
+      "mean_overround_pct": 4.236295609750911,
+      "flat_roi_home": -0.05482880556802875,
+      "flat_roi_away": -0.015107207004939392,
+      "push_rate": 0.06499775482712168
+    }
+  ],
+  "note": "Blend weight per blok dipilih hanya dari blok sebelumnya. Fitur proses = shots/SOT rolling, proxy xG, bukan xG asli."
+}

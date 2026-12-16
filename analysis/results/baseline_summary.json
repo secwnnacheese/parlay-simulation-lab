@@ -1,0 +1,423 @@
+{
+  "source": "football-data.co.uk CSV publik",
+  "seasons": [
+    "2122",
+    "2223",
+    "2324",
+    "2425",
+    "2526"
+  ],
+  "leagues": {
+    "E0": "Premier League",
+    "SP1": "La Liga",
+    "I1": "Serie A",
+    "D1": "Bundesliga",
+    "F1": "Ligue 1"
+  },
+  "matches_total": 8908,
+  "date_min": "2021-08-06",
+  "date_max": "2026-05-24",
+  "matches_by_league": {
+    "Bundesliga": 1530,
+    "La Liga": 1900,
+    "Ligue 1": 1678,
+    "Premier League": 1900,
+    "Serie A": 1900
+  },
+  "matches_by_season": {
+    "2122": 1826,
+    "2223": 1826,
+    "2324": 1752,
+    "2425": 1752,
+    "2526": 1752
+  },
+  "markets": {
+    "avg_preclosing": {
+      "available": true,
+      "n": 8907,
+      "mean_overround": 0.04867828690469148,
+      "median_overround": 0.04577182526480539,
+      "methods": {
+        "proportional": {
+          "n": 8907,
+          "log_loss": 0.9707460488259451,
+          "brier": 0.5773501668978583,
+          "rps": 0.1953889261026951,
+          "accuracy_argmax": 0.5375547322330751
+        },
+        "power": {
+          "n": 8907,
+          "log_loss": 0.9701672195850988,
+          "brier": 0.5770658262818782,
+          "rps": 0.19522044409924597,
+          "accuracy_argmax": 0.5375547322330751
+        },
+        "shin": {
+          "n": 8907,
+          "log_loss": 0.9702248586357326,
+          "brier": 0.5770947867827458,
+          "rps": 0.19524698320385436,
+          "accuracy_argmax": 0.5375547322330751
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.0656232925414468
+    },
+    "avg_closing": {
+      "available": true,
+      "n": 8908,
+      "mean_overround": 0.04730298434854599,
+      "median_overround": 0.044921600119624094,
+      "methods": {
+        "proportional": {
+          "n": 8908,
+          "log_loss": 0.9686530701341289,
+          "brier": 0.575988671638395,
+          "rps": 0.19475151949420455,
+          "accuracy_argmax": 0.5425460260440054
+        },
+        "power": {
+          "n": 8908,
+          "log_loss": 0.9680757314676001,
+          "brier": 0.5757022391162393,
+          "rps": 0.19458845970670838,
+          "accuracy_argmax": 0.5425460260440054
+        },
+        "shin": {
+          "n": 8908,
+          "log_loss": 0.9681288323191709,
+          "brier": 0.5757308223086626,
+          "rps": 0.19461328515562468,
+          "accuracy_argmax": 0.5425460260440054
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.06431035773087862
+    },
+    "b365_preclosing": {
+      "available": true,
+      "n": 8907,
+      "mean_overround": 0.05461547144260384,
+      "median_overround": 0.05402764204942079,
+      "methods": {
+        "proportional": {
+          "n": 8907,
+          "log_loss": 0.9710544666794475,
+          "brier": 0.5774281364626329,
+          "rps": 0.1954079096654055,
+          "accuracy_argmax": 0.5381160884697429
+        },
+        "power": {
+          "n": 8907,
+          "log_loss": 0.9703180797722348,
+          "brier": 0.5770581390554784,
+          "rps": 0.1951932895913112,
+          "accuracy_argmax": 0.5381160884697429
+        },
+        "shin": {
+          "n": 8907,
+          "log_loss": 0.9704219541280777,
+          "brier": 0.577106155711525,
+          "rps": 0.19523043745927,
+          "accuracy_argmax": 0.5381160884697429
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.07011040005987801
+    },
+    "b365_closing": {
+      "available": true,
+      "n": 8908,
+      "mean_overround": 0.05565044485742169,
+      "median_overround": 0.05555555555555558,
+      "methods": {
+        "proportional": {
+          "n": 8908,
+          "log_loss": 0.9690799151617693,
+          "brier": 0.5761812528373681,
+          "rps": 0.19481384653587103,
+          "accuracy_argmax": 0.5428828019757521
+        },
+        "power": {
+          "n": 8908,
+          "log_loss": 0.9683363141471154,
+          "brier": 0.575807269545559,
+          "rps": 0.1945983728379943,
+          "accuracy_argmax": 0.5428828019757521
+        },
+        "shin": {
+          "n": 8908,
+          "log_loss": 0.9684184330373674,
+          "brier": 0.575848280863229,
+          "rps": 0.19463257988554714,
+          "accuracy_argmax": 0.5428828019757521
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.07226537943421643
+    },
+    "max_preclosing": {
+      "available": true,
+      "n": 8907,
+      "mean_overround": 0.007413497005876274,
+      "median_overround": 0.00586080586080584,
+      "methods": {
+        "proportional": {
+          "n": 8907,
+          "log_loss": 0.970210282678831,
+          "brier": 0.5771089754343918,
+          "rps": 0.1952693280609307,
+          "accuracy_argmax": 0.5378915459750758
+        },
+        "power": {
+          "n": 8907,
+          "log_loss": 0.970146238649498,
+          "brier": 0.5770783255945551,
+          "rps": 0.19524878677103347,
+          "accuracy_argmax": 0.5378915459750758
+        },
+        "shin": {
+          "n": 8907,
+          "log_loss": 0.9701509368276083,
+          "brier": 0.5770823667585575,
+          "rps": 0.19525258489174374,
+          "accuracy_argmax": 0.5378915459750758
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.01997006100071105
+    },
+    "max_closing": {
+      "available": true,
+      "n": 8908,
+      "mean_overround": -0.0012477792647842341,
+      "median_overround": -0.0011545974307176632,
+      "methods": {
+        "proportional": {
+          "n": 8908,
+          "log_loss": 0.9680159107828313,
+          "brier": 0.5757070418667013,
+          "rps": 0.1946169489448574,
+          "accuracy_argmax": 0.5409744050291873
+        },
+        "power": {
+          "n": 8908,
+          "log_loss": 0.9678999961429241,
+          "brier": 0.5756545958135191,
+          "rps": 0.19458982079428963,
+          "accuracy_argmax": 0.5409744050291873
+        },
+        "shin": {
+          "n": 8908,
+          "log_loss": 0.967916294101745,
+          "brier": 0.5756649237627095,
+          "rps": 0.19459549355783273,
+          "accuracy_argmax": 0.5409744050291873
+        }
+      },
+      "flat_unit_roi_if_all_selections_bet": -0.010371950306840296
+    }
+  },
+  "league_margin_avg_closing": {
+    "Bundesliga": {
+      "n": 1530,
+      "mean_overround_avg_closing": 0.04754567191307981
+    },
+    "La Liga": {
+      "n": 1900,
+      "mean_overround_avg_closing": 0.04750164971973637
+    },
+    "Ligue 1": {
+      "n": 1678,
+      "mean_overround_avg_closing": 0.049799031699041714
+    },
+    "Premier League": {
+      "n": 1900,
+      "mean_overround_avg_closing": 0.04322360535825634
+    },
+    "Serie A": {
+      "n": 1900,
+      "mean_overround_avg_closing": 0.04878386668981971
+    }
+  },
+  "calibration_avg_closing_shin": [
+    {
+      "bin": "0.00-0.05",
+      "n_selections": 149,
+      "mean_predicted": 0.0384285347966419,
+      "observed_frequency": 0.04697986577181208,
+      "gap_observed_minus_predicted": 0.008551330975170184
+    },
+    {
+      "bin": "0.05-0.10",
+      "n_selections": 846,
+      "mean_predicted": 0.07946227414165381,
+      "observed_frequency": 0.061465721040189124,
+      "gap_observed_minus_predicted": -0.01799655310146469
+    },
+    {
+      "bin": "0.10-0.15",
+      "n_selections": 1592,
+      "mean_predicted": 0.1273054878104743,
+      "observed_frequency": 0.11620603015075377,
+      "gap_observed_minus_predicted": -0.011099457659720521
+    },
+    {
+      "bin": "0.15-0.20",
+      "n_selections": 2540,
+      "mean_predicted": 0.1770900977750739,
+      "observed_frequency": 0.18031496062992125,
+      "gap_observed_minus_predicted": 0.0032248628548473546
+    },
+    {
+      "bin": "0.20-0.30",
+      "n_selections": 9780,
+      "mean_predicted": 0.25616068819985033,
+      "observed_frequency": 0.25572597137014313,
+      "gap_observed_minus_predicted": -0.0004347168297071935
+    },
+    {
+      "bin": "0.30-0.40",
+      "n_selections": 4371,
+      "mean_predicted": 0.3407568072387729,
+      "observed_frequency": 0.3344772363303592,
+      "gap_observed_minus_predicted": -0.00627957090841369
+    },
+    {
+      "bin": "0.40-0.50",
+      "n_selections": 2843,
+      "mean_predicted": 0.4470258177430624,
+      "observed_frequency": 0.45374604291241644,
+      "gap_observed_minus_predicted": 0.006720225169354055
+    },
+    {
+      "bin": "0.50-0.60",
+      "n_selections": 2091,
+      "mean_predicted": 0.5484704534891528,
+      "observed_frequency": 0.5547584887613582,
+      "gap_observed_minus_predicted": 0.00628803527220545
+    },
+    {
+      "bin": "0.60-0.70",
+      "n_selections": 1351,
+      "mean_predicted": 0.6473488178983748,
+      "observed_frequency": 0.6550703182827535,
+      "gap_observed_minus_predicted": 0.007721500384378688
+    },
+    {
+      "bin": "0.70-0.80",
+      "n_selections": 832,
+      "mean_predicted": 0.7433508883470776,
+      "observed_frequency": 0.7560096153846154,
+      "gap_observed_minus_predicted": 0.012658727037537787
+    },
+    {
+      "bin": "0.80-1.00",
+      "n_selections": 329,
+      "mean_predicted": 0.8422128700257401,
+      "observed_frequency": 0.8480243161094225,
+      "gap_observed_minus_predicted": 0.005811446083682448
+    }
+  ],
+  "favourite_longshot_avg_closing": [
+    {
+      "fair_probability_bin": "0.00-0.10",
+      "n_selections": 995,
+      "mean_fair_probability": 0.07331752322466208,
+      "observed_frequency": 0.0592964824120603,
+      "mean_odds": 12.636964824120604,
+      "flat_unit_roi_if_all_bet": -0.28145728643216084
+    },
+    {
+      "fair_probability_bin": "0.10-0.20",
+      "n_selections": 4132,
+      "mean_fair_probability": 0.15790880564931337,
+      "observed_frequency": 0.15561471442400773,
+      "mean_odds": 6.010159728944821,
+      "flat_unit_roi_if_all_bet": -0.10199177153920622
+    },
+    {
+      "fair_probability_bin": "0.20-0.30",
+      "n_selections": 9780,
+      "mean_fair_probability": 0.25616068819985033,
+      "observed_frequency": 0.25572597137014313,
+      "mean_odds": 3.7289836400817995,
+      "flat_unit_roi_if_all_bet": -0.060208588957055206
+    },
+    {
+      "fair_probability_bin": "0.30-0.40",
+      "n_selections": 4371,
+      "mean_fair_probability": 0.3407568072387729,
+      "observed_frequency": 0.3344772363303592,
+      "mean_odds": 2.8224273621596887,
+      "flat_unit_roi_if_all_bet": -0.06553877831159918
+    },
+    {
+      "fair_probability_bin": "0.40-0.50",
+      "n_selections": 2843,
+      "mean_fair_probability": 0.4470258177430624,
+      "observed_frequency": 0.45374604291241644,
+      "mean_odds": 2.1626486106225817,
+      "flat_unit_roi_if_all_bet": -0.02109039746746395
+    },
+    {
+      "fair_probability_bin": "0.50-0.60",
+      "n_selections": 2091,
+      "mean_fair_probability": 0.5484704534891528,
+      "observed_frequency": 0.5547584887613582,
+      "mean_odds": 1.7694308943089432,
+      "flat_unit_roi_if_all_bet": -0.021257771401243436
+    },
+    {
+      "fair_probability_bin": "0.60-0.70",
+      "n_selections": 1351,
+      "mean_fair_probability": 0.6473488178983748,
+      "observed_frequency": 0.6550703182827535,
+      "mean_odds": 1.502524056254626,
+      "flat_unit_roi_if_all_bet": -0.017668393782383423
+    },
+    {
+      "fair_probability_bin": "0.70-0.80",
+      "n_selections": 832,
+      "mean_fair_probability": 0.7433508883470776,
+      "observed_frequency": 0.7560096153846154,
+      "mean_odds": 1.3110336538461538,
+      "flat_unit_roi_if_all_bet": -0.009350961538461518
+    },
+    {
+      "fair_probability_bin": "0.80-1.00",
+      "n_selections": 329,
+      "mean_fair_probability": 0.8422128700257401,
+      "observed_frequency": 0.8480243161094225,
+      "mean_odds": 1.1607598784194528,
+      "flat_unit_roi_if_all_bet": -0.017568389057750784
+    }
+  ],
+  "elo_vs_market_same_subset": {
+    "n": 7908,
+    "elo": {
+      "n": 7908,
+      "log_loss": 0.9924215090486369,
+      "brier": 0.5917992194785032,
+      "rps": 0.2024197611704316,
+      "accuracy_argmax": 0.5250379362670713
+    },
+    "avg_closing_shin": {
+      "n": 7908,
+      "log_loss": 0.9670660314095585,
+      "brier": 0.5751274321706109,
+      "rps": 0.1947947065022742,
+      "accuracy_argmax": 0.5441325240263025
+    },
+    "blend_75_market_25_elo_diagnostic": {
+      "n": 7908,
+      "log_loss": 0.9698460040707618,
+      "brier": 0.5769884500375232,
+      "rps": 0.19565295620860015,
+      "accuracy_argmax": 0.539453717754173
+    },
+    "blend_50_market_50_elo_diagnostic": {
+      "n": 7908,
+      "log_loss": 0.9748865968672296,
+      "brier": 0.5803874205444761,
+      "rps": 0.19720988188873498,
+      "accuracy_argmax": 0.5360394537177542
+    },
+    "note": "Blend hanya diagnostik in-sample untuk melihat apakah Elo membawa informasi tambahan; bobotnya tidak dipilih sebagai strategi."
+  }
+}

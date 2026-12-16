@@ -1,0 +1,53 @@
+rows_loaded(valid_result)= 484285
+eval_subset_since_2023_closing_complete= 156378
+GRID K=16.0 reg=1.0 ll=0.64208 n=156378
+GRID K=16.0 reg=0.9 ll=0.64739 n=156378
+GRID K=16.0 reg=0.8 ll=0.65264 n=156378
+GRID K=16.0 reg=0.75 ll=0.65515 n=156378
+GRID K=20.0 reg=1.0 ll=0.63730 n=156378
+GRID K=20.0 reg=0.9 ll=0.64286 n=156378
+GRID K=20.0 reg=0.8 ll=0.64849 n=156378
+GRID K=20.0 reg=0.75 ll=0.65121 n=156378
+GRID K=24.0 reg=1.0 ll=0.63373 n=156378
+GRID K=24.0 reg=0.9 ll=0.63939 n=156378
+GRID K=24.0 reg=0.8 ll=0.64527 n=156378
+GRID K=24.0 reg=0.75 ll=0.64816 n=156378
+GRID K=32.0 reg=1.0 ll=0.62919 n=156378
+GRID K=32.0 reg=0.9 ll=0.63480 n=156378
+GRID K=32.0 reg=0.8 ll=0.64091 n=156378
+GRID K=32.0 reg=0.75 ll=0.64398 n=156378
+SURF K=24.0 reg=1.0 w=0.25 probblend=False ll=0.63455 n=156378
+SURF K=24.0 reg=1.0 w=0.25 probblend=True ll=0.63480 n=156378
+SURF K=24.0 reg=1.0 w=0.5 probblend=False ll=0.63849 n=156378
+SURF K=24.0 reg=1.0 w=0.5 probblend=True ll=0.63882 n=156378
+SURF K=24.0 reg=1.0 w=0.6 probblend=False ll=0.64095 n=156378
+SURF K=24.0 reg=1.0 w=0.6 probblend=True ll=0.64124 n=156378
+SURF K=24.0 reg=1.0 w=0.75 probblend=False ll=0.64561 n=156378
+SURF K=24.0 reg=1.0 w=0.75 probblend=True ll=0.64576 n=156378
+SURF K=32.0 reg=1.0 w=0.25 probblend=False ll=0.62930 n=156378
+SURF K=32.0 reg=1.0 w=0.25 probblend=True ll=0.62957 n=156378
+SURF K=32.0 reg=1.0 w=0.5 probblend=False ll=0.63332 n=156378
+SURF K=32.0 reg=1.0 w=0.5 probblend=True ll=0.63369 n=156378
+SURF K=32.0 reg=1.0 w=0.6 probblend=False ll=0.63605 n=156378
+SURF K=32.0 reg=1.0 w=0.6 probblend=True ll=0.63635 n=156378
+SURF K=32.0 reg=1.0 w=0.75 probblend=False ll=0.64136 n=156378
+SURF K=32.0 reg=1.0 w=0.75 probblend=True ll=0.64148 n=156378
+SURF K=20.0 reg=1.0 w=0.25 probblend=False ll=0.63841 n=156378
+SURF K=20.0 reg=1.0 w=0.25 probblend=True ll=0.63863 n=156378
+SURF K=20.0 reg=1.0 w=0.5 probblend=False ll=0.64218 n=156378
+SURF K=20.0 reg=1.0 w=0.5 probblend=True ll=0.64248 n=156378
+SURF K=20.0 reg=1.0 w=0.6 probblend=False ll=0.64445 n=156378
+SURF K=20.0 reg=1.0 w=0.6 probblend=True ll=0.64471 n=156378
+SURF K=20.0 reg=1.0 w=0.75 probblend=False ll=0.64868 n=156378
+SURF K=20.0 reg=1.0 w=0.75 probblend=True ll=0.64882 n=156378
+SURF K=24.0 reg=0.9 w=0.25 probblend=False ll=0.64035 n=156378
+SURF K=24.0 reg=0.9 w=0.25 probblend=True ll=0.64055 n=156378
+SURF K=24.0 reg=0.9 w=0.5 probblend=False ll=0.64385 n=156378
+SURF K=24.0 reg=0.9 w=0.5 probblend=True ll=0.64412 n=156378
+SURF K=24.0 reg=0.9 w=0.6 probblend=False ll=0.64598 n=156378
+SURF K=24.0 reg=0.9 w=0.6 probblend=True ll=0.64622 n=156378
+SURF K=24.0 reg=0.9 w=0.75 probblend=False ll=0.64995 n=156378
+SURF K=24.0 reg=0.9 w=0.75 probblend=True ll=0.65010 n=156378
+MARKET opening ll=0.58846 n=161958
+MARKET closing ll=0.58673 n=156378
+wrote ~/lab/results/tennis_elo.json

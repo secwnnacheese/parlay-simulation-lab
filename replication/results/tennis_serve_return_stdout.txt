@@ -1,0 +1,39 @@
+columns: ['match_id', 'date', 'tournoi', 'tournoi_id', 'categorie', 'genre', 'surface', 'tour', 'joueur1', 'joueur1_id', 'joueur2', 'joueur2_id', 'cote1_ouverture', 'cote2_ouverture', 'cote1_cloture', 'cote2_cloture', 'vainqueur_id', 'score', 'duree_min']
+serve_stat_columns_present: ['surface']
+rows_valid_result: 484285
+eval_subset_closing_complete_with_score: 151882
+GRID lr=0.5 shrink=0.0 ll2023=0.67268 brier2023=0.23993 n=39003
+GRID lr=0.5 shrink=0.002 ll2023=0.67191 brier2023=0.23960 n=39003
+GRID lr=1.0 shrink=0.0 ll2023=0.67100 brier2023=0.23857 n=39003
+GRID lr=1.0 shrink=0.002 ll2023=0.66873 brier2023=0.23780 n=39003
+GRID lr=2.0 shrink=0.0 ll2023=0.67135 brier2023=0.23679 n=39003
+GRID lr=2.0 shrink=0.002 ll2023=0.66915 brier2023=0.23648 n=39003
+GRID lr=4.0 shrink=0.0 ll2023=0.68292 brier2023=0.23694 n=39003
+GRID lr=4.0 shrink=0.002 ll2023=0.68085 brier2023=0.23727 n=39003
+SELECTED lr=1.0 shrink=0.002 (on 2023 only)
+MODEL serve/return all: logloss=0.65562 brier=0.23184 n=151882
+MARKET closing proportional (same rows): logloss=0.58372 brier=0.20031 n=151882
+MARKET closing proportional (all 2023+ closing complete, no score filter): n=156378 ll=0.58673 (prior run)
+YEAR 2023 model ll=0.66873 brier=0.23780 n=39003
+YEAR 2024 model ll=0.66573 brier=0.23663 n=25411
+YEAR 2025 model ll=0.65071 brier=0.22930 n=41376
+YEAR 2026 model ll=0.64337 brier=0.22643 n=46092
+BLEND market_w=0.25: logloss=0.62638 brier=0.21862 n=151882
+BLEND market_w=0.5: logloss=0.60515 brier=0.20895 n=151882
+BLEND market_w=0.6: logloss=0.59861 brier=0.20609 n=151882
+BLEND market_w=0.7: logloss=0.59316 brier=0.20379 n=151882
+BLEND market_w=0.75: logloss=0.59085 brier=0.20285 n=151882
+BLEND market_w=0.8: logloss=0.58882 brier=0.20206 n=151882
+BLEND market_w=0.9: logloss=0.58563 brier=0.20090 n=151882
+ECE model = 0.02319
+CAL {'bin': '0.0-0.1', 'n': 506, 'pred_mean': 0.07198, 'obs_rate': 0.11858}
+CAL {'bin': '0.1-0.2', 'n': 4029, 'pred_mean': 0.1621, 'obs_rate': 0.21072}
+CAL {'bin': '0.2-0.3', 'n': 12124, 'pred_mean': 0.25731, 'obs_rate': 0.29652}
+CAL {'bin': '0.3-0.4', 'n': 23680, 'pred_mean': 0.35455, 'obs_rate': 0.38758}
+CAL {'bin': '0.4-0.5', 'n': 33536, 'pred_mean': 0.45134, 'obs_rate': 0.46395}
+CAL {'bin': '0.5-0.6', 'n': 33964, 'pred_mean': 0.54837, 'obs_rate': 0.54143}
+CAL {'bin': '0.6-0.7', 'n': 24870, 'pred_mean': 0.64612, 'obs_rate': 0.62288}
+CAL {'bin': '0.7-0.8', 'n': 13489, 'pred_mean': 0.7434, 'obs_rate': 0.70161}
+CAL {'bin': '0.8-0.9', 'n': 4919, 'pred_mean': 0.83858, 'obs_rate': 0.79386}
+CAL {'bin': '0.9-1.0', 'n': 765, 'pred_mean': 0.93121, 'obs_rate': 0.89935}
+wrote ~/lab/results/tennis_serve_return.json

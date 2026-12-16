@@ -1,0 +1,11 @@
+data/
+.venv/
+.venv-pb/
+__pycache__/
+*.pyc
+*.csv
+!paper_ledger.csv
+.env
+*.env
+*secret*
+*credentials*

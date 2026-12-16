@@ -1,0 +1,37 @@
+=== FOOTBALL BASELINE (raw stdout) ===
+files=25 rows_total=8908 rows_used_1x2=8908 rows_pre=8907
+--- (1) devig closing 1X2 ---
+n=8908 mean_overround=4.7303% mean_k=1.051123 mean_z=0.023858
+logloss power=0.968080 shin=0.968129 mult=0.968653 shin-power=0.000049
+muse closing shin=0.96707 diff=0.001059
+--- (2) pre vs closing ---
+n_pre=8907 pre_shin=0.970225 pre_power=0.970168
+closing_shin=0.968129 closing_power=0.968080 pre-closing(shin)=0.002096
+--- (3) ROI 1X2 closing ---
+home: n=8908 profit=-673.2 roi=-7.5573%
+draw: n=8908 profit=-326.79 roi=-3.6685%
+away: n=8908 profit=-718.64 roi=-8.0674%
+all3: n=26724 profit=-1718.63 roi=-6.431%
+favorite: n=8908 profit=-101.08 roi=-1.1347%
+underdog: n=8908 profit=-939.76 roi=-10.5496%
+mean_of_three_strategies=-6.4311% muse=-6.43%
+closest=all3 roi=-6.431% diff=-0.001pp
+--- (4) calibration Shin ---
+0.0-0.1: n=995 pred=0.073318 actual=0.059296 err=0.014021 roi=-28.1457%
+0.1-0.2: n=4132 pred=0.157909 actual=0.155615 err=0.002294 roi=-10.1992%
+0.2-0.3: n=9780 pred=0.256161 actual=0.255726 err=0.000435 roi=-6.0209%
+0.3-0.4: n=4371 pred=0.340757 actual=0.334477 err=0.00628 roi=-6.5539%
+0.4-0.5: n=2843 pred=0.447026 actual=0.453746 err=0.00672 roi=-2.109%
+0.5-0.6: n=2091 pred=0.54847 actual=0.554758 err=0.006288 roi=-2.1258%
+0.6-0.7: n=1351 pred=0.647349 actual=0.65507 err=0.007722 roi=-1.7668%
+0.7-0.8: n=832 pred=0.743351 actual=0.75601 err=0.012659 roi=-0.9351%
+0.8-0.9: n=314 pred=0.838792 actual=0.840764 err=0.001973 roi=-2.1752%
+0.9-1.0: n=15 pred=0.913831 actual=1.0 err=0.086169 roi=7.0%
+bin80-100: n=329 pred=0.842213 actual=0.848024 roi=-1.7568% muse=-1.76% diff=0.0032pp
+bin90-100: n=15 roi=7.0%
+--- (5) Elo walk-forward ---
+default K=20 HA=60 init=1500 draw=const0.26 burn=1000 n_eval=7908
+elo_ll=1.001939 closing_shin_same_n=0.967387 closing_shin_full=0.968129
+muse elo=0.99242 closing=0.96707 n=7908 diff_elo=0.009519
+best_grid: 30.0/60.0/decay ll=0.995027 diff=0.002607
+wrote ~/lab/results/football_baseline.json

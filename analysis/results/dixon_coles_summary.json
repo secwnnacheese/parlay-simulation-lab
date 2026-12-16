@@ -1,0 +1,63 @@
+{
+  "library": "penaltyblog",
+  "xi_time_decay": 0.0018,
+  "train_window_days": 1095,
+  "refit_every_days": 30,
+  "min_train_matches": 380,
+  "n_evaluated_same_subset": 6967,
+  "date_min_evaluated": "2022-08-05",
+  "date_max_evaluated": "2026-05-24",
+  "refit_counts": {
+    "poisson": 177,
+    "dixon_coles": 177
+  },
+  "fallback_base_rate_counts": {
+    "poisson": 131,
+    "dixon_coles": 131
+  },
+  "models": {
+    "poisson": {
+      "n": 6967,
+      "log_loss": 0.9949192531126924,
+      "brier": 0.5933367778765071,
+      "rps": 0.2030356038824124,
+      "accuracy_argmax": 0.5228936414525621
+    },
+    "dixon_coles": {
+      "n": 6967,
+      "log_loss": 0.9947566920135237,
+      "brier": 0.5931686551416411,
+      "rps": 0.20300238549804922,
+      "accuracy_argmax": 0.5226065738481412
+    },
+    "avg_closing_shin": {
+      "n": 6967,
+      "log_loss": 0.9653196781880016,
+      "brier": 0.5740637029827057,
+      "rps": 0.19398153646465227,
+      "accuracy_argmax": 0.5457155160040189
+    },
+    "avg_closing_power": {
+      "n": 6967,
+      "log_loss": 0.9652129948561563,
+      "brier": 0.5740031282057861,
+      "rps": 0.19394090685216375,
+      "accuracy_argmax": 0.5457155160040189
+    },
+    "blend_75_market_shin_25_dixon_coles_diagnostic": {
+      "n": 6967,
+      "log_loss": 0.9688526362852312,
+      "brier": 0.5762327073740048,
+      "rps": 0.19504536849011175,
+      "accuracy_argmax": 0.5401176977178126
+    },
+    "blend_50_market_shin_50_dixon_coles_diagnostic": {
+      "n": 6967,
+      "log_loss": 0.9747972961801915,
+      "brier": 0.5801398675309271,
+      "rps": 0.1969034540041644,
+      "accuracy_argmax": 0.5332280752117123
+    }
+  },
+  "note": "Blend hanya diagnostik. Bobot tidak dituning pada subset evaluasi dan tidak dipilih sebagai strategi."
+}

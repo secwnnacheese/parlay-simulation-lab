@@ -1,36 +1,36 @@
 # Parlay Simulation Lab
 
-Riset dan simulasi/paper-trading probabilitas olahraga lintas cabang: sepak bola, tenis, dan berikutnya basket, American football, baseball, hoki es, MMA, esports.
+Research and paper-trading simulation of sports probabilities across football, tennis, and, next, basketball, American football, baseball, ice hockey, MMA, and esports.
 
-Ini bukan sistem rekomendasi bet, bukan copy tipster, dan tidak terhubung ke akun taruhan mana pun. Tujuannya mengukur apakah model bisa mengalahkan closing market secara out-of-sample. Sampai 16 Desember 2026 jawabannya: **belum ada edge yang terbukti di olahraga mana pun**. Semua model yang diuji kalah dari closing market.
+This is not a betting recommendation system, not tipster copying, and it is not connected to any betting account. The goal is to measure whether a model can beat the closing market out of sample. As of 16 December 2026, the answer is: **no proven edge in any sport**. Every model tested loses to the closing market.
 
-## Struktur
+## Structure
 
-- `docs/` — laporan riset ringkas: protokol pematangan, baseline pasar, pipeline, audit Asian handicap, riset semua olahraga.
-- `analysis/results/` — ringkasan output JSON terukur.
-- `replication/results/` — ringkasan hasil reproduksi independen putaran 1-2, termasuk koreksi atas klaim analisis awal.
+- `docs/` — summarized research reports: maturation protocol, market baselines, pipelines, Asian handicap audit, cross-sport research.
+- `analysis/results/` — summarized measured JSON outputs.
+- `replication/results/` — summarized independent replication results from rounds 1–2, including corrections to the initial analysis.
 
-Repo publik ini versi ringkas. Script, parameter model detail, catatan internal, dan roadmap tool tidak dipublikasikan.
+This public repository is a summarized version. Scripts, detailed model parameters, internal notes, and tool roadmaps are not published.
 
-## Cara kerja
+## How it works
 
-Loop pematangan: riset sumber primer, hipotesis terukur, script deterministik, walk-forward tanpa leakage, ablation, audit kalibrasi/interval kepercayaan/multiple-testing, retro, putusan simpan atau buang.
+The maturation loop: primary-source research, a measurable hypothesis, a deterministic script, walk-forward evaluation without leakage, ablation, calibration / confidence-interval / multiple-testing audits, a retrospective, and a keep-or-discard decision.
 
-Gate promosi: model hanya disebut punya indikasi edge bila mengalahkan closing market out-of-sample (log loss, Brier, RPS), terkalibrasi, stabil antar-liga dan musim, dan CLV paper-trading positif meyakinkan di sampel besar.
+Promotion gate: a model is only considered to show an indication of edge if it beats the closing market out of sample (log loss, Brier, RPS), is calibrated, is stable across leagues and seasons, and shows convincingly positive paper-trading CLV on a large sample.
 
 ## Data
 
-Raw data tidak disertakan di repo.
+Raw data is not included in this repository.
 
-- Sepak bola: football-data.co.uk, penggunaan pribadi, tidak didistribusikan ulang.
-- Tenis: Valuebetennis, Tennis results and odds since 2021, https://www.valuebetennis.com/en/donnees.htm (CC BY 4.0, atribusi wajib).
+- Football: football-data.co.uk, personal use, not redistributed.
+- Tennis: Valuebetennis, Tennis results and odds since 2021, https://www.valuebetennis.com/en/donnees.htm (CC BY 4.0, attribution required).
 
-## Temuan utama sejauh ini
+## Main findings so far
 
-- Margin per leg parlay terakumulasi; parlay panjang menghancurkan bankroll kecil.
-- Closing market adalah estimator probabilitas terbaik yang terukur di sepak bola dan tenis.
-- Elo, Dixon-Coles, dan fitur proses belum menambah informasi di atas pasar; bobot blend optimal menyusut ke nol.
-- Asian handicap liga top adalah pasar sepak bola termurah yang terukur, tetap negatif secara historis.
-- Favorit tenis menang 68,87% tetapi ROI flat tetap negatif; underdog jauh lebih mahal.
-- Putaran 3–6 menutup jalur data historis closing: line shopping Asian handicap dan filter sharp-vs-soft pada Asian handicap, 1X2, dan over/under 2,5 semuanya tidak lolos gate out-of-sample.
-- Putaran 7 berjalan live: snapshot odds forward bertimestamp dan paper ledger append-only untuk mengukur CLV kandidat yang di-preregistrasi. Ringkasannya di `docs/Ringkasan-Putaran-3-7-20261216.md`.
+- Per-leg parlay margin compounds; long parlays destroy a small bankroll.
+- The closing market is the best measured probability estimator in both football and tennis.
+- Elo, Dixon–Coles, and process features add no information above the market; the optimal blend weight shrinks to zero.
+- Top-league Asian handicap is the cheapest measured football market, and still historically negative.
+- Tennis favourites win 68.87% of the time, yet flat ROI is still negative; underdogs are far more expensive.
+- Rounds 3–6 closed the historical closing-data path: Asian handicap line shopping and sharp-vs-soft filters on Asian handicap, 1X2, and over/under 2.5 all failed the out-of-sample gate.
+- Round 7 is live: timestamped forward odds snapshots and an append-only paper ledger measuring the CLV of pre-registered candidates. Summary in `docs/Ringkasan-Putaran-3-7-20261216.md`.

@@ -32,3 +32,5 @@ Raw data tidak disertakan di repo.
 - Elo, Dixon-Coles, dan fitur proses belum menambah informasi di atas pasar; bobot blend optimal menyusut ke nol.
 - Asian handicap liga top adalah pasar sepak bola termurah yang terukur, tetap negatif secara historis.
 - Favorit tenis menang 68,87% tetapi ROI flat tetap negatif; underdog jauh lebih mahal.
+- Putaran 3–6 menutup jalur data historis closing: line shopping Asian handicap dan filter sharp-vs-soft pada Asian handicap, 1X2, dan over/under 2,5 semuanya tidak lolos gate out-of-sample.
+- Putaran 7 berjalan live: snapshot odds forward bertimestamp dan paper ledger append-only untuk mengukur CLV kandidat yang di-preregistrasi. Ringkasannya di `docs/Ringkasan-Putaran-3-7-20261216.md`.
